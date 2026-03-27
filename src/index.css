@@ -1,0 +1,25 @@
+body {
+  background-color: #f0f2f5;
+  font-family: "Segoq UT",'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+/* Spinner animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Button hover effect */
+button:hover {
+  opacity: 0.9;
+}
+
+/* Input styling */
+input {
+  outline: none;
+}
+
+/* Smooth UI */
+* {
+  box-sizing: border-box;
+}
